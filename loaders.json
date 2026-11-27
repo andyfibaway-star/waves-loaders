@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Xiaomi Redmi A7 (India / Global) [Unisoc]",
+    "fdl1Url": "https://raw.githubusercontent.com/andyfibaway-star/waves-loaders/main/xiaomi/redmi_a7/fdl1.bin",
+    "fdl1Addr": "0x5500",
+    "fdl2Url": "https://raw.githubusercontent.com/andyfibaway-star/waves-loaders/main/xiaomi/redmi_a7/fdl2.bin",
+    "fdl2Addr": "0x9efffe00"
+  },
+  {
+    "name": "Generic Unisoc T606 / T612 / T616",
+    "fdl1Url": "https://raw.githubusercontent.com/andyfibaway-star/waves-loaders/main/unisoc/t606/fdl1.bin",
+    "fdl1Addr": "0x5500",
+    "fdl2Url": "https://raw.githubusercontent.com/andyfibaway-star/waves-loaders/main/unisoc/t606/fdl2.bin",
+    "fdl2Addr": "0x9efffe00"
+  }
+]
